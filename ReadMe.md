@@ -45,7 +45,7 @@ I like building things end to end: from data produced by a device, through a pro
 
 ## Projects
 
-### [esp32-mqtt-raspberry-pi](https://github.com/yaya-785/esp32-mqtt-raspberry-pi)
+### [esp32-mqtt-raspberry-pi](https://github.com/yaya-785/esp32-raspberry-pi3)
 
 An ESP32 publishes a JSON message every 5 seconds over MQTT to a Mosquitto broker on a Raspberry Pi 3, and reads it back by subscribing to the same topic. Includes non-blocking firmware (`AsyncMqttClient`), scripted broker setup and documented debugging notes. Payload is simulated for now; authentication and TLS are planned.
 
